@@ -10,7 +10,7 @@ React.js, JavaScript, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB, RE
 
 ## Featured Projects
 
-- [Maamar](https://github.com/Sameh-Alouthman/maamar-platform) — Collaborative real estate platform built with the MERN Stack, developed as a contributor in a 4-member team.
+- [Maamar](https://github.com/Sameh-Alouthman/maamar-platform) — Collaborative real-estate and home-services platform built with the MERN Stack, developed as a contributor in a 4-member team. Users can request home services such as carpentry, metalwork and plumbing, and each request is routed to the relevant tradespeople.
 - [Sparx Chat](https://github.com/Sameh-Alouthman/Chat) — Real-time chat application built with the MERN Stack and Socket.io, featuring one-to-one messaging and authentication.
 - [Kids Scholar](https://github.com/Sameh-Alouthman/kids-Schooler) — Educational interactive games for kids aged 10+, covering math, science, and language skills.
 
